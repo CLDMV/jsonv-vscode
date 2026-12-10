@@ -14,9 +14,9 @@
 		"fix:headers": "fix-headers --config .configs/fix-headers.json"
 	},
 	"devDependencies": {
-		"@cldmv/configs": "^1.2.4",
-		"@cldmv/fix-headers": "^2.6.3",
-		"@cldmv/vitest-runner": "^1.11.6",
+		"@cldmv/configs": "^1.7.0",
+		"@cldmv/fix-headers": "^2.6.4",
+		"@cldmv/vitest-runner": "^1.11.7",
 		"@vscode/vsce": "^4.0.0",
 		"vitest": "^5.1.2",
 		"vscode-oniguruma": "^2.0.1",
