@@ -9,7 +9,7 @@ https://github.com/CLDMV/jsonv
 
 ### Latest: v0.1.12 (December 2026)
 
-- **Dev-tooling refresh ([#67](https://github.com/CLDMV/jsonv-vscode/pull/67), [#65](https://github.com/CLDMV/jsonv-vscode/pull/65))** — `@cldmv/fix-headers` moves to 2.6.3, `@cldmv/vitest-runner` to 1.11.6 and `vitest` to 5.1.2, every file header is restamped with repo-relative paths, and `ci.yml` follows the v4.43.0 template so release PRs stop rerunning a matrix their push run already passed. The grammar, language configuration and icons are unchanged; it's a drop-in replacement for the previous version.
+- **Dev-tooling refresh ([#67](https://github.com/CLDMV/jsonv-vscode/pull/67), [#65](https://github.com/CLDMV/jsonv-vscode/pull/65))** — `@cldmv/fix-headers` moves to 2.6.4, `@cldmv/vitest-runner` to 2.1.0, `@cldmv/configs` to 1.7.0 and `vitest` to 5.1.2, every file header is restamped with repo-relative paths, and `ci.yml` follows the v4.43.0 template so release PRs stop rerunning a matrix their push run already passed. The grammar, language configuration and icons are unchanged; it's a drop-in replacement for the previous version.
 - [View full v0.1.12 Changelog](https://github.com/CLDMV/jsonv-vscode/blob/master/docs/changelog/v0/v0.1.12.md)
 
 ### Recent Releases
