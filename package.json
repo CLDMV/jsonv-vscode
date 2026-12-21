@@ -15,7 +15,7 @@
 	},
 	"devDependencies": {
 		"@cldmv/configs": "^1.8.0",
-		"@cldmv/fix-headers": "^2.7.1",
+		"@cldmv/fix-headers": "^2.8.0",
 		"@cldmv/vitest-runner": "^2.2.3",
 		"@vscode/vsce": "^4.0.0",
 		"vitest": "^5.1.2",
