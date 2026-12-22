@@ -9,7 +9,7 @@ https://github.com/CLDMV/jsonv
 
 ### Latest: v0.1.14 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#81](https://github.com/CLDMV/jsonv-vscode/pull/81), [#83](https://github.com/CLDMV/jsonv-vscode/pull/83), [#84](https://github.com/CLDMV/jsonv-vscode/pull/84), [#85](https://github.com/CLDMV/jsonv-vscode/pull/85)). The extension itself is unchanged.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#81](https://github.com/CLDMV/jsonv-vscode/pull/81), [#83](https://github.com/CLDMV/jsonv-vscode/pull/83), [#84](https://github.com/CLDMV/jsonv-vscode/pull/84), [#85](https://github.com/CLDMV/jsonv-vscode/pull/85), [#87](https://github.com/CLDMV/jsonv-vscode/pull/87)). The extension itself is unchanged.
 - [View full v0.1.14 Changelog](https://github.com/CLDMV/jsonv-vscode/blob/master/docs/changelog/v0/v0.1.14.md)
 
 ### Recent Releases
